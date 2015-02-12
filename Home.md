@@ -17,3 +17,4 @@ Nous avons prévu les développements suivants
 * * Corrections diverses
 * Version 3 _à venir_
 * * Intégration de l'interface graphique Prestashop Bootstrap
+* * Création de votre compte Ecopresto.com directement depuis le module Ecopresto Dropshipping
